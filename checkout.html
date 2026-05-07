@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Checkout</h1>
+</header>
+
+<main class="checkout-layout">
+
+
+  <section class="checkout-form">
+
+    
+    <section>
+      <h2>Shipping Address</h2>
+      <fieldset>
+        <label>
+          Full Name
+          <input type="text" name="name" required>
+        </label><br>
+
+        <label>
+          Street Address
+          <input type="text" name="street" required>
+        </label><br>
+
+        <label>
+          City
+          <input type="text" name="city" required>
+        </label><br>
+
+        <label>
+          ZIP Code
+          <input type="text" name="zip" required>
+        </label>
+      </fieldset>
+    </section>
+
+   
+    <section>
+      <h2>Payment Method</h2>
+      <form>
+        <label>
+          <input type="radio" name="payment" value="card" required>
+          Gcash
+        </label><br>
+
+        <label>
+          <input type="radio" name="payment" value="paypal">
+          Cash on delivery
+        </label>
+      </form>
+    </section>
+
+  </section>
+
+ 
+  <aside class="order-summary">
+    <h2>Order Summary</h2>
+
+    <p>Casual T-Shirt <span class="price">499</span></p>
+    <p>Casual Shoes <span class="price">499</span></p>
+
+    <hr>
+
+    <p><strong>Total:</strong> <span class="price">998</span></p>
+
+    <button class="place-order">Place Order</button>
+  </aside>
+
+</main>
+
+</body>
